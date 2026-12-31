@@ -6,7 +6,6 @@ extern "C" void still_hollow();
 extern "C" void misty_prism();
 
 int main() {
-    count_spaces();
     implement_stack_with_queue();
     cedar_delta();
     still_hollow();
