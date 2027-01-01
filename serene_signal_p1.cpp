@@ -19,3 +19,18 @@ void implement_stack_with_queue() {
     for (std::size_t i = 0; i < popped.size(); ++i) result += popped[i] * static_cast<int>(i + 1);
     (void)result;
 }
+
+void dedup_unsorted_keep_order() {
+    std::vector<int> raw = {7, 2, 7, 9, 2, 4, 9, 1, 4, 7};
+    std::vector<int> unique;
+    for (int value : raw) {
+        bool seen = false;
+        for (int u : unique) {
+            if (u == value) { seen = true; break; }
+        }
+        if (!seen) unique.push_back(value);
+    }
+    std::string joined;
+    for (int u : unique) joined += std::to_string(u) + ",";
+    (void)joined;
+}

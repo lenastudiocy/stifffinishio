@@ -7,6 +7,8 @@ extern "C" void misty_prism();
 
 int main() {
     implement_stack_with_queue();
+    count_inversions_merge();
+    dedup_unsorted_keep_order();
     cedar_delta();
     still_hollow();
     misty_prism();
